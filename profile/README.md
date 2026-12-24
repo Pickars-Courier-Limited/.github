@@ -21,7 +21,7 @@ Book a trusted dispatch rider, see the price before you pay, and follow your pac
 | | App | For | Download |
 |---|---|---|---|
 | <img src="https://raw.githubusercontent.com/Pickars-Courier-Limited/.github/main/profile/pickars.png" width="48" alt=""> | **Pickars** | Sending packages | [App Store](https://apps.apple.com/ng/app/pickars/id6746796884) · [Google Play](https://play.google.com/store/apps/details?id=com.pickars.app) |
-| <img src="https://raw.githubusercontent.com/Pickars-Courier-Limited/.github/main/profile/riders.png" width="48" alt=""> | **Pickars Riders** | Delivering them | [App Store](https://apps.apple.com/ng/app/pickars-riders/id6748903962) · [Google Play](https://play.google.com/store/apps/details?id=com.pickars.drivers) |
+| <img src="https://raw.githubusercontent.com/Pickars-Courier-Limited/.github/main/profile/riders.png?v=2" width="48" alt=""> | **Pickars Riders** | Delivering them | [App Store](https://apps.apple.com/ng/app/pickars-riders/id6748903962) · [Google Play](https://play.google.com/store/apps/details?id=com.pickars.drivers) |
 
 ## What we build with
 
